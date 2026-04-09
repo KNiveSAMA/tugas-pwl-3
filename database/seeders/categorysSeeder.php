@@ -14,6 +14,7 @@ class categorysSeeder extends Seeder
     {
         DB::table('categorys')->insert([
             'category'=>'horor'
+            //
         ]);
     }
 }
